@@ -10,8 +10,12 @@ conda activate 250829-pybind11-tensor
 ## Build This Package
 
 ```sh
-pip install -r requirements.txt
-pip list
+# https://pybind11.readthedocs.io/en/stable/compiling.html#modules-with-setuptools
+# To use pybind11 inside your setup.py, you have to have some system to ensure that pybind11 is installed when you build your package.
+pip install pybind11
+# https://pytorch.org/get-started/previous-versions/
+pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu118
+
 pip install .
 ```
 
